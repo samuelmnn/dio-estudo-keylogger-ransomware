@@ -10,11 +10,6 @@ Registo do desafio **Simulando um Malware de Captura de Dados Simples em Python 
 - **Tratamento de teclas especiais:** mapeamento de `Space`, `Enter`, `Tab`, `Backspace`, `Esc` e restantes teclas especiais no bloco `except AttributeError`.
 - **Saída de teste (`log.txt`):** confirmação de que a captura local funcionou durante o ensaio.
 
-## Falhas e ajustes detetados
-
-- **Erro de digitação no código:** na linha do `Backspace` apareceu `f.writte(" ")` em vez de `f.write(" ")`, o que provoca `AttributeError` quando essa tecla é acionada.
-- **Higiene antes de publicar:** o `log.txt` de teste contém texto digitado durante a execução (incluindo pesquisas e teclas como `[ESC]` e `[Key.print_screen]`), por isso deve ser limpo ou substituído por um exemplo fictício antes de ficar público.
-- **Execução:** encerrar o processo no terminal após o teste evita capturas indesejadas na máquina.
 
 ## Defesa e mitigação
 
